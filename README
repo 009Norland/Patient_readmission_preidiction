@@ -1,0 +1,30 @@
+cat > README.md << 'EOF'
+# 🏥 Patient Readmission Prediction
+
+An end-to-end Machine Learning project predicting 30-day hospital readmission risk using messy clinical data — built to simulate real-world Data Science challenges in a Kenyan healthcare context.
+
+## Project Structure
+- `patient_readmission_prediction.ipynb` — Main notebook (EDA → Cleaning → Feature Engineering → ML Modelling → Evaluation)
+
+## Key Steps
+1. **Messy Data Generation** — 3,000 patient records with missing values, inconsistent formats, impossible values and duplicates
+2. **EDA** — Uncovered 38% missing HbA1c, 7 inconsistent gender formats, impossible ages
+3. **Data Cleaning** — Standardised categories, fixed outliers, removed duplicates
+4. **Feature Engineering** — Created 13 domain-driven features (is_chronic, pulse_pressure, repeat_patient etc.)
+5. **ML Modelling** — Logistic Regression, Random Forest, Gradient Boosting with 5-fold CV
+6. **Evaluation** — ROC-AUC, Confusion Matrix, Precision-Recall, Feature Importance
+7. **Business Insights** — Risk stratification (HIGH/MEDIUM/LOW) with KES 45M estimated annual impact
+
+## Results
+| Model | CV AUC | Test AUC |
+|---|---|---|
+| Logistic Regression | 0.739 | 0.708 |
+| Random Forest | 0.717 | 0.696 |
+| Gradient Boosting | 0.699 | 0.660 |
+
+## Tech Stack
+Python · pandas · numpy · scikit-learn · matplotlib · seaborn
+
+## Context
+Built as part of interview preparation for a Data Engineering/Analytics role.
+EOF
